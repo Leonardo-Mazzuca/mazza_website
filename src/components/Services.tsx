@@ -6,38 +6,56 @@ import {
   IconBarbell,
 } from "@tabler/icons-react";
 
-const services = [
-  {
-    icon: IconUser,
-    title: "Sessões Individuais",
-    description:
-      "Treino 100% personalizado com foco nos seus objetivos, limitações e rotina.",
-    image:
-      "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=400&fit=crop",
-  },
+const groupModalities = [
+  "Aeróbica",
+  "Localizada",
+  "Circuito",
+  "Training",
+  "Spinning",
+  "Step",
+] as const;
+
+type Service = {
+  icon: typeof IconUsers;
+  title: string;
+  description: string;
+  image: string;
+  tags?: readonly string[];
+};
+
+const services: Service[] = [
   {
     icon: IconUsers,
     title: "Aulas em Grupo",
     description:
-      "Energia coletiva, motivação e resultados em um ambiente dinâmico e desafiador.",
+      "Aulas dinâmicas e motivadoras nas modalidades: aeróbica, localizada, circuito, training, spinning e step.",
     image:
       "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=400&fit=crop",
-  },
-  {
-    icon: IconDeviceLaptop,
-    title: "Treino Online",
-    description:
-      "Acompanhamento à distância com planilhas, vídeos e suporte direto via WhatsApp.",
-    image:
-      "https://images.unsplash.com/photo-1599058945522-28d584b6f53f?w=400&h=400&fit=crop",
+    tags: groupModalities,
   },
   {
     icon: IconBarbell,
-    title: "Personal Session",
+    title: "Aeróbica Competitiva",
     description:
-      "Sessões intensivas de alta performance para quem busca resultados acelerados.",
+      "Preparação técnica e artística para atletas e equipes, com a experiência de um bi-campeão nacional.",
+    image:
+      "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=400&fit=crop",
+  },
+  {
+    icon: IconUser,
+    title: "Treinamento Desportivo",
+    description:
+      "Programas personalizados de condicionamento físico, força e resistência para resultados consistentes.",
     image:
       "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=400&fit=crop",
+  },
+  {
+    icon: IconDeviceLaptop,
+    title: "Consultoria & Eventos",
+    description:
+      "Ministração de aulas e workshops em convenções nacionais e internacionais — Europa, EUA e América Latina.",
+    image:
+      "https://images.unsplash.com/photo-1599058945522-28d584b6f53f?w=400&h=400&fit=crop",
   },
 ];
 
@@ -61,9 +79,9 @@ export function Services() {
             transition={{ delay: 0.1 }}
             className="max-w-md text-neutral-400"
           >
-            Três décadas refinando uma metodologia que une ciência, experiência
-            e resultados reais. Cada aluno recebe um plano único, pensado para
-            sua realidade.
+            Três décadas de experiência em aulas em grupo e treinamento
+            desportivo. Metodologia testada em academias, palcos e competições
+            de aeróbica em todo o mundo.
           </motion.p>
         </div>
 
@@ -95,6 +113,18 @@ export function Services() {
                 <p className="mt-2 text-sm leading-relaxed text-neutral-400">
                   {service.description}
                 </p>
+                {service.tags && (
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {service.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full border border-mazza-lime/20 bg-mazza-lime/5 px-2.5 py-0.5 text-xs text-mazza-lime"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             </motion.div>
           ))}

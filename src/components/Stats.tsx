@@ -1,10 +1,10 @@
 import { AnimatedCounter } from "./ui/animated-counter";
 
 const stats = [
-  { value: 30, suffix: "+", label: "Anos de Experiência" },
-  { value: 1000, suffix: "+", label: "Alunos Transformados" },
-  { value: 15, suffix: "+", label: "Modalidades de Treino" },
-  { value: 100, suffix: "%", label: "Dedicação ao Resultado" },
+  { value: 30, suffix: "+", label: "Anos em Aulas & Treino" },
+  { value: 2, suffix: "x", label: "Bi-Campeão Nacional" },
+  { value: 6, suffix: "+", label: "Modalidades em Grupo" },
+  { value: 3, suffix: "", label: "Continentes Atuando" },
 ];
 
 export function Stats() {

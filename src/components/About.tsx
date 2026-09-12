@@ -16,11 +16,11 @@ export function About() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="font-display mb-8 text-4xl font-black tracking-tight uppercase md:text-5xl">
-              Sobre Mim
+              Experiências
             </h2>
 
             <TextGenerateEffect
-              words="Há mais de 30 anos dedico minha vida à transformação física e mental de pessoas que buscam resultados de verdade. Não sou apenas um personal trainer — sou um mentor, um coach e um parceiro na sua jornada."
+              words="Ex-atleta de aeróbica competitiva e árbitro internacional. Tenho 30 anos de experiência em aulas e treinamento desportivo. Minha paixão é levar energia, técnica e resultados para cada aluno, seja em sala de aula ou em competições de alto nível."
               className="text-base font-normal text-neutral-300 md:text-lg"
             />
 
@@ -32,21 +32,21 @@ export function About() {
               className="mt-8 space-y-4 text-neutral-400"
             >
               <p>
-                Minha trajetória começou nos anos 90, quando a educação física
-                ainda estava em transformação no Brasil. Desde então, me
-                especializei em musculação, condicionamento físico, reabilitação
-                e preparação atlética.
+                Me especializei em aulas em grupo, atuando em várias academias
+                de São Paulo.
               </p>
               <p>
-                Já treinei atletas amadores, executivos, idosos e pessoas em
-                reabilitação. Cada história é única, e é essa diversidade que me
-                tornou o profissional que sou hoje — capaz de adaptar qualquer
-                metodologia à sua realidade.
+                Atuei em várias convenções na Europa, EUA e América Latina,
+                ministrando aulas de aeróbica, step latino e aerobox.
               </p>
               <p>
-                Acredito que treinar é muito mais do que levantar pesos. É
-                disciplina, consistência e a coragem de sair da zona de
-                conforto todos os dias.
+                Bi-campeão nacional como treinador de aeróbica competitiva, em
+                Asunción (PY).
+              </p>
+              <p>
+                Acredito que treinar é muito mais do que movimentar o corpo. É
+                disciplina, consistência e a coragem de superar limites todos os
+                dias.
               </p>
             </motion.div>
 
@@ -90,10 +90,10 @@ export function About() {
               >
                 <div className="text-center">
                   <p className="font-display text-xs font-bold tracking-widest text-mazza-lime uppercase">
-                    30 Anos
+                    Bi-Campeão
                   </p>
                   <p className="font-display text-[10px] leading-tight font-bold tracking-wider text-white uppercase">
-                    Força & Poder
+                    Aeróbica Nacional
                   </p>
                 </div>
               </motion.div>

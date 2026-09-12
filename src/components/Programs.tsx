@@ -1,33 +1,52 @@
 import { motion } from "framer-motion";
 import { WHATSAPP_URL } from "../lib/constants";
 
-const programs = [
+type Program = {
+  number: string;
+  title: string;
+  titleLines?: [string, string];
+  description: string;
+  image: string;
+  tags: string[];
+};
+
+const programs: Program[] = [
   {
     number: "01",
-    title: "Hipertrofia & Força",
+    title: "Localizada & Spinning",
     description:
-      "Programa focado em ganho de massa muscular e aumento de força, com periodização avançada e acompanhamento nutricional básico.",
+      "Combinação de fortalecimento muscular com localizada e bike indoor no spinning, para tonificar o corpo e elevar a resistência cardiovascular.",
     image:
-      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&h=800&fit=crop",
-    tags: ["Musculação", "Força", "Massa Muscular"],
+      "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&h=800&fit=crop",
+    tags: ["Localizada", "Spinning", "Força"],
   },
   {
     number: "02",
-    title: "Condicionamento & Emagrecimento",
+    title: "Condicionamento Físico",
+    titleLines: ["Condicionamento", "Físico"],
     description:
-      "Treinos de alta intensidade combinando cardio, funcional e musculação para queimar gordura e definir o corpo de forma saudável.",
+      "Melhore resistência, disposição e performance com exercícios variados e acompanhamento profissional.",
     image:
       "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&h=800&fit=crop",
-    tags: ["Cardio", "Funcional", "Emagrecimento"],
+    tags: ["Resistência", "Cardio", "Performance"],
   },
   {
     number: "03",
-    title: "Reabilitação & Mobilidade",
+    title: "Calistenia",
     description:
-      "Programa especializado para recuperação de lesões, melhoria da postura e ganho de mobilidade com exercícios seguros e progressivos.",
+      "Treino com peso corporal para ganho de força, controle e mobilidade, usando barras, solo e movimentos funcionais avançados.",
     image:
-      "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&h=800&fit=crop",
-    tags: ["Reabilitação", "Postura", "Mobilidade"],
+      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&h=800&fit=crop",
+    tags: ["Peso Corporal", "Força", "Mobilidade"],
+  },
+  {
+    number: "04",
+    title: "HIIT",
+    description:
+      "Treinos intervalados de alta intensidade para queimar gordura, acelerar o metabolismo e maximizar resultados em menos tempo.",
+    image:
+      "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=800&fit=crop",
+    tags: ["Alta Intensidade", "Emagrecimento", "Cardio"],
   },
 ];
 
@@ -44,7 +63,7 @@ export function Programs() {
           Meus Programas de Treino
         </motion.h2>
 
-        <div className="grid gap-8 lg:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {programs.map((program, index) => (
             <motion.div
               key={program.title}
@@ -52,7 +71,7 @@ export function Programs() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.15 }}
-              className="group relative overflow-hidden rounded-3xl border border-white/5 bg-mazza-charcoal"
+              className="group relative flex flex-col overflow-hidden rounded-3xl border border-white/5 bg-mazza-charcoal"
             >
               <div className="relative h-72 overflow-hidden">
                 <img
@@ -66,9 +85,17 @@ export function Programs() {
                 </span>
               </div>
 
-              <div className="p-8">
-                <h3 className="font-display text-2xl font-bold tracking-wide uppercase">
-                  {program.title}
+              <div className="flex flex-1 flex-col p-6 md:p-8">
+                <h3 className="font-display min-h-[3.25rem] text-lg leading-tight font-bold tracking-normal uppercase md:text-xl">
+                  {program.titleLines ? (
+                    program.titleLines.map((line) => (
+                      <span key={line} className="block">
+                        {line}
+                      </span>
+                    ))
+                  ) : (
+                    program.title
+                  )}
                 </h3>
                 <p className="mt-4 text-sm leading-relaxed text-neutral-400">
                   {program.description}

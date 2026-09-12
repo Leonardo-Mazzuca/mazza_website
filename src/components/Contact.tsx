@@ -31,7 +31,7 @@ export function Contact() {
           className="mx-auto mt-6 max-w-xl text-lg text-neutral-400"
         >
           Entre em contato agora e comece sua jornada com quem tem 30 anos de
-          experiência transformando vidas através do treino.
+          experiência em aulas, treinamento desportivo e aeróbica competitiva.
         </motion.p>
 
         <motion.div
@@ -79,7 +79,7 @@ export function Footer() {
             MAZZA
           </p>
           <p className="mt-1 text-sm text-neutral-500">
-            Personal Trainer — 30 anos de excelência
+            Aulas & Treinamento Desportivo — 30 anos de excelência
           </p>
         </div>
 

@@ -22,21 +22,31 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="flex-1 text-center lg:text-left"
         >
-          <motion.p
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
-            className="mb-4 text-sm font-semibold tracking-[0.3em] text-neutral-400 uppercase"
+            className="mb-6"
           >
-            Antonio Carlos Mazza
-          </motion.p>
+            <p className="font-display text-2xl font-bold tracking-wide text-white md:text-3xl lg:text-4xl">
+              Antonio Carlos Mazzuca
+            </p>
+            <motion.span
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.55 }}
+              className="mt-3 inline-block rounded-full bg-mazza-lime px-4 py-1.5 text-xs font-bold tracking-widest text-mazza-dark uppercase md:text-sm"
+            >
+              Professor
+            </motion.span>
+          </motion.div>
 
-          <h1 className="font-display text-5xl leading-[1.1] font-black tracking-tight uppercase md:text-6xl lg:text-7xl">
+          <h1 className="font-display text-4xl leading-[1.1] font-black tracking-tight uppercase md:text-5xl lg:text-6xl">
             30 Anos de{" "}
             <Highlight>
-              <span className="text-mazza-lime">Elite</span>
+              <span className="text-mazza-lime">Experiência</span>
             </Highlight>{" "}
-            em Coaching
+            em Aulas e Treinamento Desportivo
           </h1>
 
           <motion.p
@@ -45,9 +55,9 @@ export function Hero() {
             transition={{ delay: 0.6 }}
             className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-400"
           >
-            Transforme seu corpo e sua mente com quem entende de resultado.
-            Treinos personalizados, acompanhamento de perto e décadas de
-            experiência ao seu lado.
+            Bi-campeão nacional como treinador de aeróbica competitiva.
+            Três décadas dedicadas a transformar vidas por meio de aulas em
+            grupo, treinamento desportivo e coaching de alta performance.
           </motion.p>
 
           <motion.div
@@ -88,7 +98,7 @@ export function Hero() {
             <div className="relative overflow-hidden rounded-3xl border border-white/10">
               <img
                 src="/images/mazza-hero.png"
-                alt="Antonio Carlos Mazza - Personal Trainer"
+                alt="Antonio Carlos Mazzuca - Ex-atleta de Aeróbica de Competição"
                 className="h-auto w-full object-cover grayscale transition-all duration-700 hover:grayscale-0"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-mazza-dark/80 via-transparent to-transparent" />
@@ -103,7 +113,7 @@ export function Hero() {
                 30+
               </p>
               <p className="text-center text-xs tracking-wider text-neutral-400 uppercase">
-                Anos de Experiência
+                Anos em Aulas & Treino
               </p>
             </motion.div>
           </div>

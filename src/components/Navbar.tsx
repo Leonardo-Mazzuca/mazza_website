@@ -8,7 +8,7 @@ import { INSTAGRAM_URL, WHATSAPP_URL } from "../lib/constants";
 const navLinks = [
   { label: "Início", href: "#inicio" },
   { label: "Serviços", href: "#servicos" },
-  { label: "Sobre", href: "#sobre" },
+  { label: "Experiências", href: "#sobre" },
   { label: "Programas", href: "#programas" },
   { label: "Depoimentos", href: "#depoimentos" },
   { label: "Contato", href: "#contato" },
